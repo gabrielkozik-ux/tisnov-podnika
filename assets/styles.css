@@ -217,7 +217,15 @@ section { padding: 88px 0; }
 .bonus p { margin: 0; color: var(--muted); font-size: .95rem; }
 @media (max-width: 640px) { .bonus { padding: 16px 16px; } }
 .form-actions { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 0 auto 24px; text-align: center; }
-.form-actions span { color: var(--muted); font-size: .9rem; }
+.form-actions > span { color: var(--muted); font-size: .9rem; }
+.form-actions .mobile-only { display: none; }
+/* Na mobilu (a ve Facebooku/Instagramu) se vložený formulář Google často nenačte → jen tlačítko */
+@media (max-width: 640px) {
+  .form-card { display: none; }
+  .form-actions .desktop-only { display: none; }
+  .form-actions .mobile-only { display: inline; }
+  .form-actions .btn { width: 100%; justify-content: center; font-size: 1.05rem; padding-top: 16px; padding-bottom: 16px; }
+}
 .form-placeholder {
   border: 2px dashed var(--sage); border-radius: 12px; padding: 56px 24px; text-align: center; color: var(--muted);
 }
