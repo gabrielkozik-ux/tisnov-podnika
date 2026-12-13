@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/styles.css?v=20261213b">
+  <link rel="stylesheet" href="assets/styles.css?v=20261213c">
 </head>
 <body>
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
@@ -72,7 +72,7 @@
   <!-- HERO s původním rozložením a ilustrací Tišnovska s rozhlednou Klucanina -->
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-text">
         <span class="eyebrow">Průzkum mezi podnikateli Tišnovska</span>
         <h1 id="hero-title">Tišnov podniká.<br><em>Co od města potřebujete?</em></h1>
         <p class="lead">Krátký průzkum mezi podnikateli z Tišnova a okolí. Výsledky předáme vedení města a pošleme je každému, kdo se zapojí.</p>
@@ -81,10 +81,16 @@
           <!-- Počítadlo: číslo z Apps Scriptu; pod prahem (scripts/counter.js, MIN_ZOBRAZIT) se ukáže „Zapojují se první firmy“ -->
           <span class="counter"><span class="dot"></span>Zapojilo se už <strong id="pocet-firem">…</strong> firem</span>
         </div>
+        <!-- ZAPOJENÉ FIRMY: jen ty, které ve formuláři zaškrtly souhlas se zveřejněním názvu.
+             Doplň názvy oddělené „ · “ a smaž atribut hidden. -->
+        <p class="zapojeni" hidden><span>Už se zapojili:</span> [Firma A] · [Firma B] · [Firma C]</p>
       </div>
-      <!-- ZAPOJENÉ FIRMY: jen ty, které ve formuláři zaškrtly souhlas se zveřejněním názvu.
-           Doplň názvy oddělené „ · “ a smaž atribut hidden. -->
-      <p class="zapojeni" hidden><span>Už se zapojili:</span> [Firma A] · [Firma B] · [Firma C]</p>
+      <figure class="hero-video">
+        <video class="intro-video" controls preload="none" playsinline poster="assets/video/uvod.jpg" aria-label="Video: Gabriel Kožík představuje průzkum Tišnov podniká (titulky jsou součástí videa)">
+          <source src="assets/video/uvod.mp4" type="video/mp4">
+        </video>
+        <figcaption>Půl minuty o tom, proč průzkum děláme</figcaption>
+      </figure>
       <ul class="facts" aria-label="Průzkum v číslech">
         <li><b>4</b><span>minuty na vyplnění</span></li>
         <li><b>12</b><span>otázek, většina na zaškrtnutí</span></li>
@@ -385,18 +391,6 @@
     </div>
   </section>
 
-  <!-- VIDEO -->
-  <section class="video-sec" aria-labelledby="video-title">
-    <div class="wrap">
-      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
-        <span class="eyebrow">Proč to děláme</span>
-        <h2 id="video-title">Za půl minuty vysvětlíme proč</h2>
-      </div>
-      <video class="intro-video" controls preload="none" playsinline poster="assets/video/uvod.jpg" aria-label="Video: Gabriel Kožík představuje průzkum Tišnov podniká (titulky jsou součástí videa)">
-        <source src="assets/video/uvod.mp4" type="video/mp4">
-      </video>
-    </div>
-  </section>
 
   <!-- KDO -->
   <section id="kdo" aria-labelledby="kdo-title">
